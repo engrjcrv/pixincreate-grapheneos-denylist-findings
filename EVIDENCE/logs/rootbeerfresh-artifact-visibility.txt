@@ -1,0 +1,6 @@
+### com.kimchangyoun.rootbeerFresh.sample PID=4363
+ABSENT /system_ext/bin/su
+ABSENT /system_ext/bin/magisk
+ABSENT /debug_ramdisk/magisk
+ABSENT /system/lib64/libzygisk_bridge.so
+ABSENT /system/lib64/libzygisk_impl.so

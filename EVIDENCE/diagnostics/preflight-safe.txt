@@ -1,0 +1,20 @@
+### magisk settings safe
+key=denylist|value=0
+key=zygisk|value=1
+key=bootloop|value=0
+### modules props safe
+---/data/adb/modules/nbv3_compat_control---
+id=nbv3_compat_control
+name=NBV3 FORCE_DENYLIST_UNMOUNT Control
+version=diagnostic-1
+versionCode=1
+author=local-diagnostic
+description=Diagnostic-only Zygisk module: requests FORCE_DENYLIST_UNMOUNT only for RootBeerFresh.
+---/data/adb/modules/zygisk_shamiko---
+id=zygisk_shamiko
+name=Shamiko
+version=v1.2.5 (414)
+versionCode=414
+author=LSPosed Developers
+description=[❌ Unsupported environment] これで勝ったと思うなよ―――!!
+updateJson=https://lsposed.github.io/releases/shamiko.json

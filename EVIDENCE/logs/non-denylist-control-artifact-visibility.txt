@@ -1,0 +1,6 @@
+### com.jcrv.idinspector PID=5081
+PRESENT /system_ext/bin/su
+PRESENT /system_ext/bin/magisk
+PRESENT /debug_ramdisk/magisk
+PRESENT /system/lib64/libzygisk_bridge.so
+PRESENT /system/lib64/libzygisk_impl.so

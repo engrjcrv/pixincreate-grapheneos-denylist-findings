@@ -1,0 +1,6 @@
+NativeBridgeItf symbol line: 52: 0000000000012e70   120 OBJECT  GLOBAL DEFAULT   22 NativeBridgeItf
+bridge NativeBridgeItf table size = 120: PASS
+bridge exports NativeBridgeItf: PASS
+impl does not export NativeBridgeItf: PASS
+bridge NativeBridgeItf version 3: PASS
+bridge-owned final unload remains intact: PASS

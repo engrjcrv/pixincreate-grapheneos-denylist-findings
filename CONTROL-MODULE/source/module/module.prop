@@ -1,0 +1,6 @@
+id=nbv3_compat_general
+name=NBV3 DenyList FORCE_DENYLIST_UNMOUNT General
+version=diagnostic-general-1
+versionCode=1
+author=local-diagnostic
+description=Diagnostic Zygisk module: requests FORCE_DENYLIST_UNMOUNT for public API PROCESS_ON_DENYLIST app processes only.

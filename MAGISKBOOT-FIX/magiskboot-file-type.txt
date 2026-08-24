@@ -1,0 +1,1 @@
+./BACKUP-REFERENCE/magiskboot/magiskboot: ELF 64-bit LSB executable, ARM aarch64, version 1 (SYSV), statically linked, BuildID[sha1]=dc9bfe511fcaaf1b42e9438a0def1f7906f83130, with debug_info, not stripped

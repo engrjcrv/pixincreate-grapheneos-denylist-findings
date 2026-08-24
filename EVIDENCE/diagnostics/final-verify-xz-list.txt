@@ -1,0 +1,7 @@
+name	./EVIDENCE/diagnostic-ota/final-verify/cpio/cpio_tree/overlay.d/sbin/magisk.xz
+file	1	1	720508	3453248	0.209	None	0
+name	./EVIDENCE/diagnostic-ota/final-verify/cpio/cpio_tree/overlay.d/sbin/zygisk_bridge.xz
+file	1	1	19220	47312	0.406	None	0
+name	./EVIDENCE/diagnostic-ota/final-verify/cpio/cpio_tree/overlay.d/sbin/zygisk_impl.xz
+file	1	1	1192004	6431488	0.185	None	0
+totals	3	3	1931732	9932048	0.194	None	0	3

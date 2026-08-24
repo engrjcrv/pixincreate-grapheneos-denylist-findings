@@ -1,0 +1,13 @@
+diff --git a/native/src/boot/compress.rs b/native/src/boot/compress.rs
+index 483d177..14aac1b 100644
+--- a/native/src/boot/compress.rs
++++ b/native/src/boot/compress.rs
+@@ -223,7 +223,7 @@ pub fn get_encoder<'a, W: Write + 'a>(
+     Ok(match format {
+         FileFormat::XZ => {
+             let mut opt = XzOptions::with_preset(9);
+-            opt.set_check_sum_type(CheckType::Crc32);
++            opt.set_check_sum_type(CheckType::None);
+             Box::new(XzWriter::new(w, opt)?)
+         }
+         FileFormat::LZMA => Box::new(LzmaWriter::new_use_header(

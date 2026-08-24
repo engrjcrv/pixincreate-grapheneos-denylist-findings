@@ -1,0 +1,44 @@
+### postboot props
+List of devices attached
+REDACTED_SERIAL         device usb:<redacted> product:shiba model:Pixel_8 device:shiba transport_id:<redacted>
+
+shiba
+17
+37
+green
+locked
+1
+### root
+uid=0(root) gid=0(root) groups=0(root) context=u:r:magisk:s0
+Enforcing
+### magisk
+30800
+381ded74:MAGISK:D
+Root is required for this operation
+### modules
+---/data/adb/modules/nbv3_compat_control---
+id=nbv3_compat_control
+name=NBV3 FORCE_DENYLIST_UNMOUNT Control
+version=diagnostic-1
+versionCode=1
+author=local-diagnostic
+description=Diagnostic-only Zygisk module: requests FORCE_DENYLIST_UNMOUNT only for RootBeerFresh.
+---/data/adb/modules/nbv3_compat_general---
+id=nbv3_compat_general
+name=NBV3 DenyList FORCE_DENYLIST_UNMOUNT General
+version=diagnostic-general-1
+versionCode=1
+author=local-diagnostic
+description=Diagnostic Zygisk module: requests FORCE_DENYLIST_UNMOUNT for public API PROCESS_ON_DENYLIST app processes only.
+---/data/adb/modules/zygisk_shamiko---
+id=zygisk_shamiko
+name=Shamiko
+version=v1.2.5 (414)
+versionCode=414
+author=LSPosed Developers
+description=[❌ Unsupported environment] これで勝ったと思うなよ―――!!
+updateJson=https://lsposed.github.io/releases/shamiko.json
+### denylist
+com.anu.developers3k.rootchecker|com.anu.developers3k.rootchecker
+com.joeykrim.rootcheck|com.joeykrim.rootcheck
+com.kimchangyoun.rootbeerFresh.sample|com.kimchangyoun.rootbeerFresh.sample

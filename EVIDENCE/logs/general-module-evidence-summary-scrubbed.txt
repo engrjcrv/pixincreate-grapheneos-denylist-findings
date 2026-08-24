@@ -1,0 +1,196 @@
+### summary files
+===== com.kimchangyoun.rootbeerFresh.sample =====
+PID:
+4363
+LOG KEY:
+08-24 20:59:21.800  4363  4363 I Magisk  : zygisk64: [NBV3-DIAG] setOption ENTER opt=0
+08-24 20:59:21.800  4363  4363 I Magisk  : zygisk64: [NBV3-DIAG] FORCE_DENYLIST_UNMOUNT REQUESTED
+08-24 20:59:21.800  4363  4363 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT SET flags=0x16
+08-24 20:59:21.800  4363  4363 I NBV3-COMPAT: [NBV3-COMPAT] FORCE_DENYLIST_UNMOUNT REQUESTED
+08-24 20:59:21.800  4363  4363 I NBV3-GENERAL: [NBV3-GENERAL] preAppSpecialize
+08-24 20:59:21.801  4363  4363 I NBV3-GENERAL: [NBV3-GENERAL] package=com.kimchangyoun.rootbeerFresh.sample
+08-24 20:59:21.801  4363  4363 I NBV3-GENERAL: [NBV3-GENERAL] deny-target=true
+08-24 20:59:21.801  4363  4363 I NBV3-GENERAL: [NBV3-GENERAL] FORCE_DENYLIST_UNMOUNT REQUESTED
+08-24 20:59:21.801  4363  4363 I Magisk  : zygisk64: [NBV3-DIAG] setOption ENTER opt=0
+08-24 20:59:21.801  4363  4363 I Magisk  : zygisk64: [NBV3-DIAG] FORCE_DENYLIST_UNMOUNT REQUESTED
+08-24 20:59:21.801  4363  4363 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT SET flags=0x16
+08-24 20:59:21.801  4363  4363 I NBV3-GENERAL: [NBV3-GENERAL] FORCE_DENYLIST_UNMOUNT COMPLETE
+08-24 20:59:21.805  4363  4363 I Magisk  : zygisk64: [NBV3-DIAG] unshare CLONE_NEWNS flags=0x20000 ctx_flags=0x16
+08-24 20:59:21.805  4363  4363 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT -> revert_unmount BEGIN
+08-24 20:59:21.818  4363  4363 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT -> revert_unmount END
+ARTIFACTS:
+### com.kimchangyoun.rootbeerFresh.sample PID=4363
+ABSENT /system_ext/bin/su
+ABSENT /system_ext/bin/magisk
+ABSENT /debug_ramdisk/magisk
+ABSENT /system/lib64/libzygisk_bridge.so
+ABSENT /system/lib64/libzygisk_impl.so
+MOUNT SEARCH:
+0 ./EVIDENCE/device-test/app-com_kimchangyoun_rootbeerFresh_sample/mount-search-final.txt
+UI TEXT:
+RootbeerFresh
+info
+Get on GitHub
+Root Management Apps
+Potentially Dangerous Apps
+Root Cloaking Apps
+TestKeys
+BusyBoxBinary
+SU Binary
+2nd SU Binary check
+For RW Paths
+Dangerous Props
+Root via native check
+SE linux Flag Is Enabled
+Magisk specific checks
+Magisk UDS check
+ROOTED*
+===== com.anu.developers3k.rootchecker =====
+PID:
+4487
+LOG KEY:
+08-24 20:59:38.307  4487  4487 I NBV3-GENERAL: [NBV3-GENERAL] preAppSpecialize
+08-24 20:59:38.307  4487  4487 I NBV3-GENERAL: [NBV3-GENERAL] package=com.anu.developers3k.rootchecker
+08-24 20:59:38.307  4487  4487 I NBV3-GENERAL: [NBV3-GENERAL] deny-target=true
+08-24 20:59:38.307  4487  4487 I NBV3-GENERAL: [NBV3-GENERAL] FORCE_DENYLIST_UNMOUNT REQUESTED
+08-24 20:59:38.307  4487  4487 I Magisk  : zygisk64: [NBV3-DIAG] setOption ENTER opt=0
+08-24 20:59:38.307  4487  4487 I Magisk  : zygisk64: [NBV3-DIAG] FORCE_DENYLIST_UNMOUNT REQUESTED
+08-24 20:59:38.308  4487  4487 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT SET flags=0x16
+08-24 20:59:38.308  4487  4487 I NBV3-GENERAL: [NBV3-GENERAL] FORCE_DENYLIST_UNMOUNT COMPLETE
+08-24 20:59:38.311  4487  4487 I Magisk  : zygisk64: [NBV3-DIAG] unshare CLONE_NEWNS flags=0x20000 ctx_flags=0x16
+08-24 20:59:38.311  4487  4487 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT -> revert_unmount BEGIN
+08-24 20:59:38.324  4487  4487 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT -> revert_unmount END
+08-24 20:59:39.051  4595  4595 I NBV3-GENERAL: [NBV3-GENERAL] preAppSpecialize
+08-24 20:59:39.051  4595  4595 I NBV3-GENERAL: [NBV3-GENERAL] package=app.vanadium.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+08-24 20:59:39.051  4595  4595 I NBV3-GENERAL: [NBV3-GENERAL] deny-target=false
+08-24 20:59:39.055  4595  4595 I Magisk  : zygisk64: [NBV3-DIAG] unshare CLONE_NEWNS flags=0x20000 ctx_flags=0x6
+08-24 20:59:39.055  4595  4595 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT NOT SET
+ARTIFACTS:
+### com.anu.developers3k.rootchecker PID=4487
+ABSENT /system_ext/bin/su
+ABSENT /system_ext/bin/magisk
+ABSENT /debug_ramdisk/magisk
+ABSENT /system/lib64/libzygisk_bridge.so
+ABSENT /system/lib64/libzygisk_impl.so
+MOUNT SEARCH:
+0 ./EVIDENCE/device-test/app-com_anu_developers3k_rootchecker/mount-search-final.txt
+UI TEXT:
+Root Result
+Your Pixel 8 is
+NOT Rooted
+Android 17
+Not rooted device
+Detail Check
+Checking:
+Results:
+Root Management Apps
+Not detected
+Potentially dangerous Apps
+Not detected
+Test Keys
+Not detected
+BusyBox Binary
+Not detected
+SuperUser Binary
+Not detected
+SuperUser Exists
+Not detected
+Read/Write Paths
+Not detected
+Dangerous Props
+Not detected
+Root Native
+Not detected
+Root Cloaking Apps
+Not detected
+Root Check
+Build Info
+Why Root?
+About
+Advanced Root Checker
+Remove Ads
+User Info
+===== com.joeykrim.rootcheck =====
+PID:
+4738
+LOG KEY:
+08-24 20:59:48.101  4738  4738 I NBV3-GENERAL: [NBV3-GENERAL] preAppSpecialize
+08-24 20:59:48.101  4738  4738 I NBV3-GENERAL: [NBV3-GENERAL] package=com.joeykrim.rootcheck
+08-24 20:59:48.101  4738  4738 I NBV3-GENERAL: [NBV3-GENERAL] deny-target=true
+08-24 20:59:48.101  4738  4738 I NBV3-GENERAL: [NBV3-GENERAL] FORCE_DENYLIST_UNMOUNT REQUESTED
+08-24 20:59:48.101  4738  4738 I Magisk  : zygisk64: [NBV3-DIAG] setOption ENTER opt=0
+08-24 20:59:48.101  4738  4738 I Magisk  : zygisk64: [NBV3-DIAG] FORCE_DENYLIST_UNMOUNT REQUESTED
+08-24 20:59:48.101  4738  4738 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT SET flags=0x16
+08-24 20:59:48.101  4738  4738 I NBV3-GENERAL: [NBV3-GENERAL] FORCE_DENYLIST_UNMOUNT COMPLETE
+08-24 20:59:48.105  4738  4738 I Magisk  : zygisk64: [NBV3-DIAG] unshare CLONE_NEWNS flags=0x20000 ctx_flags=0x16
+08-24 20:59:48.105  4738  4738 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT -> revert_unmount BEGIN
+08-24 20:59:48.118  4738  4738 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT -> revert_unmount END
+08-24 20:59:48.989  4842  4842 I NBV3-GENERAL: [NBV3-GENERAL] preAppSpecialize
+08-24 20:59:48.989  4842  4842 I NBV3-GENERAL: [NBV3-GENERAL] package=app.vanadium.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+08-24 20:59:48.989  4842  4842 I NBV3-GENERAL: [NBV3-GENERAL] deny-target=false
+08-24 20:59:48.993  4842  4842 I Magisk  : zygisk64: [NBV3-DIAG] unshare CLONE_NEWNS flags=0x20000 ctx_flags=0x6
+08-24 20:59:48.993  4842  4842 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT NOT SET
+ARTIFACTS:
+### com.joeykrim.rootcheck PID=4738
+ABSENT /system_ext/bin/su
+ABSENT /system_ext/bin/magisk
+ABSENT /debug_ramdisk/magisk
+ABSENT /system/lib64/libzygisk_bridge.so
+ABSENT /system/lib64/libzygisk_impl.so
+MOUNT SEARCH:
+0 ./EVIDENCE/device-test/app-com_joeykrim_rootcheck/mount-search-final.txt
+UI TEXT:
+Root Checker Basic
+Share
+More options
+VERIFY ROOT
+VERIFY ROOT
+UPGRADES
+UPGRADES
+RANKINGS
+RANKINGS
+ROOT BASICS
+ROOT BASICS
+Sorry! Root access is not properly installed on this device.
+Device: Pixel 8
+Android Version: 17
+Date and Time: 8/24/26 8:59 PM
+Advanced Root Checker
+Adds: Customized assistance about the most important aspects of root status.
+UPGRADE
+Advanced Root Checker
+Root Account Status
+Provide specific details around the status of the root user account on the device.
+UPGRADE
+Advanced Root Checker
+Superuser App Status
+Provide specific details around the installed Superuser Applications, such as name and version number.
+UPGRADE
+===== com.jcrv.idinspector =====
+PID:
+5081
+LOG KEY:
+08-24 20:59:57.881  5081  5081 I NBV3-GENERAL: [NBV3-GENERAL] preAppSpecialize
+08-24 20:59:57.881  5081  5081 I NBV3-GENERAL: [NBV3-GENERAL] package=com.jcrv.idinspector
+08-24 20:59:57.881  5081  5081 I NBV3-GENERAL: [NBV3-GENERAL] deny-target=false
+08-24 20:59:57.885  5081  5081 I Magisk  : zygisk64: [NBV3-DIAG] unshare CLONE_NEWNS flags=0x20000 ctx_flags=0x6
+08-24 20:59:57.885  5081  5081 I Magisk  : zygisk64: [NBV3-DIAG] DO_REVERT_UNMOUNT NOT SET
+ARTIFACTS:
+### com.jcrv.idinspector PID=5081
+PRESENT /system_ext/bin/su
+PRESENT /system_ext/bin/magisk
+PRESENT /debug_ramdisk/magisk
+PRESENT /system/lib64/libzygisk_bridge.so
+PRESENT /system/lib64/libzygisk_impl.so
+MOUNT SEARCH:
+8 ./EVIDENCE/device-test/app-com_jcrv_idinspector/mount-search-final.txt
+67866 67865 0:26 /system_ext/bin /system_ext/bin ro,relatime master:15 - tmpfs magisk rw,seclabel,mode=755
+67873 67866 0:18 /magisk /system_ext/bin/magisk ro,relatime master:14 - tmpfs magisk rw,seclabel,size=3523684k,nr_inodes=880921,mode=755
+67874 67866 0:18 /magiskpolicy /system_ext/bin/magiskpolicy ro,relatime master:14 - tmpfs magisk rw,seclabel,size=3523684k,nr_inodes=880921,mode=755
+67878 67829 0:18 / /debug_ramdisk rw,relatime master:14 - tmpfs magisk rw,seclabel,size=3523684k,nr_inodes=880921,mode=755
+67879 67878 0:27 / /debug_ramdisk/.magisk/pts rw,nosuid,noexec,relatime master:16 - devpts devpts rw,seclabel,mode=600,ptmxmode=000
+67988 67829 0:26 /system/lib64 /system/lib64 ro,relatime master:15 - tmpfs magisk rw,seclabel,mode=755
+68764 67988 0:18 /zygisk_bridge /system/lib64/libzygisk_bridge.so ro,relatime master:14 - tmpfs magisk rw,seclabel,size=3523684k,nr_inodes=880921,mode=755
+68765 67988 0:18 /zygisk_impl /system/lib64/libzygisk_impl.so ro,relatime master:14 - tmpfs magisk rw,seclabel,size=3523684k,nr_inodes=880921,mode=755
+UI TEXT:
+<omitted: not needed; may contain device/app identity details>

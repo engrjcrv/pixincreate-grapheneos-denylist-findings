@@ -1,0 +1,102 @@
+### source files
+./CONTROL-MODULE/src/nbv3_general.cpp
+./CONTROL-MODULE/src/zygisk.hpp
+./CONTROL-MODULE/module/module.prop
+./CONTROL-MODULE/module/customize.sh
+./CONTROL-MODULE/build.sh
+### build command
+bash ./CONTROL-MODULE/build.sh
+### build info
+CXX=aarch64-linux-android35-clang++
+7fe607f8e7c04acca178db0b2e684608531d91aed1a969298ea58a1d86a65c6a  ./CONTROL-MODULE/module/zygisk/arm64-v8a.so
+3fb7d28b9eb997ab936d89ce0ac0b8eb712c4983f5eb95b0898f0443005e0e0e  ./CONTROL-MODULE/out/nbv3-compat-general.zip
+### file
+./CONTROL-MODULE/module/zygisk/arm64-v8a.so:  ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 35, built by NDK r30-beta2 (15729638), stripped
+./CONTROL-MODULE/out/nbv3-compat-general.zip: Zip archive data, made by v3.0 UNIX, extract using at least v2.0, last modified Aug 24 2026 19:52:48, uncompressed size 265, method=deflate
+### readelf header
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           AArch64
+  Version:                           0x1
+  Entry point address:               0x0
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          4376 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         10
+  Size of section headers:           64 (bytes)
+  Number of section headers:         24
+  Section header string table index: 23
+### exported/forbidden symbols
+     7: 00000000000048d8   220 FUNC    GLOBAL DEFAULT   13 zygisk_module_entry
+### dynamic imports
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND
+     1: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __register_atfork@LIBC (2)
+     4: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND __cxa_guard_acquire
+     5: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND __cxa_guard_release
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __android_log_print
+### public API option disasm
+    4adc: 91183908     	add	x8, x8, #0x60e
+    4ae0: 721f031f     	tst	w24, #0x2
+    4ae4: 90ffffe9     	adrp	x9, 0x0
+    4ae8: 91159529     	add	x9, x9, #0x565
+    4aec: 90ffffe2     	adrp	x2, 0x0
+    4af0: 91184c42     	add	x2, x2, #0x613
+    4af4: 9a880123     	csel	x3, x9, x8, eq
+    4af8: 9400002c     	bl	0x4ba8 <zygisk_module_entry+0x2d0>
+    4afc: 12000708     	and	w8, w24, #0x3
+    4b00: 7100091f     	cmp	w8, #0x2
+    4b04: 1a9f07e8     	cset	w8, ne
+    4b08: 340001fb     	cbz	w27, 0x4b44 <zygisk_module_entry+0x26c>
+    4b0c: 2a1a0108     	orr	w8, w8, w26
+    4b10: 370001a8     	tbnz	w8, #0x0, 0x4b44 <zygisk_module_entry+0x26c>
+    4b14: 90ffffe2     	adrp	x2, 0x0
+    4b18: 9115ac42     	add	x2, x2, #0x56b
+    4b1c: 94000020     	bl	0x4b9c <zygisk_module_entry+0x2c4>
+    4b20: f94006a8     	ldr	x8, [x21, #0x8]
+    4b24: 2a1f03e1     	mov	w1, wzr
+    4b28: f9400108     	ldr	x8, [x8]
+    4b2c: f9401d09     	ldr	x9, [x8, #0x38]
+    4b30: f9400100     	ldr	x0, [x8]
+    4b34: d63f0120     	blr	x9
+    4b38: 90ffffe2     	adrp	x2, 0x0
+    4b3c: 91169442     	add	x2, x2, #0x5a5
+    4b40: 94000017     	bl	0x4b9c <zygisk_module_entry+0x2c4>
+    4b44: f10002df     	cmp	x22, #0x0
+    4b48: 1a9f1728     	csinc	w8, w25, wzr, ne
+    4b4c: 36000108     	tbz	w8, #0x0, 0x4b6c <zygisk_module_entry+0x294>
+    4b50: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+    4b54: f9400bfb     	ldr	x27, [sp, #0x10]
+    4b58: a94457f6     	ldp	x22, x21, [sp, #0x40]
+    4b5c: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+    4b60: a94267fa     	ldp	x26, x25, [sp, #0x20]
+    4b64: a8c67bfd     	ldp	x29, x30, [sp], #0x60
+### strings required
+NBV3-GENERAL
+[NBV3-GENERAL] FORCE_DENYLIST_UNMOUNT REQUESTED
+[NBV3-GENERAL] FORCE_DENYLIST_UNMOUNT COMPLETE
+[NBV3-GENERAL] preAppSpecialize
+[NBV3-GENERAL] package=%s
+[NBV3-GENERAL] deny-target=%s
+### strings forbidden except required FORCE token
+### source hardcoded package check
+./CONTROL-MODULE/src/zygisk.hpp:77:    DLCLOSE_MODULE_LIBRARY = 1,
+### zip listing
+Archive:  ./CONTROL-MODULE/out/nbv3-compat-general.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      265  2026-08-24 19:52   module.prop
+       12  2026-08-24 19:52   customize.sh
+        0  2026-08-24 19:52   zygisk/
+     5912  2026-08-24 19:52   zygisk/arm64-v8a.so
+---------                     -------
+     6189                     4 files
